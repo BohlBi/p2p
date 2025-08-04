@@ -81,21 +81,6 @@ fun P2PScreen(viewModel: P2PViewModel = viewModel()) {
                         Text("Smart Connect")
                     }
                 }
-                Button(onClick = { viewModel.tryMultiplePorts() }) {
-                    Text("Test Ports")
-                }
-                Button(onClick = { viewModel.diagnoseMultiplePorts() }) {
-                    Text("Scan Ports")
-                }
-                Button(onClick = { viewModel.tryWebSocketStyleConnection() }) {
-                    Text("Try WebSocket")
-                }
-                Button(onClick = { viewModel.tryAlternativeConnection() }) {
-                    Text("Try Alternative")
-                }
-                Button(onClick = { viewModel.diagnoseConnection() }) {
-                    Text("Diagnose")
-                }
                 // Peer IP input
                 OutlinedTextField(
                     value = uiState.peerIpInput,
